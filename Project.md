@@ -1,5 +1,9 @@
 # Welcome to the GenomeAnalysis_Project wiki!
 
+This wiki contains all the necessary information for this Project in Genome Analysis. More in detail it contains the following: 
+
+
+
 ## Introduction 
 
 [Multi-omics Reveals the Lifestyle of the Acidophilic, Mineral-Oxidizing Model Species Leptospirillum ferriphilum T](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5772234/)
