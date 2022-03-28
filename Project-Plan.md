@@ -1,6 +1,7 @@
 ## Background
 
 The project is based on the paper by Christel et al (2018): [Multi-omics reveal the lifestyle of the acidophilic, mineral-oxidizing model species Leptospirillum ferriphilumT](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5772234/)
+The aim of this project is to reproduce and discuss the results of the above cited paper and to get a better understanding of the bioinformatics workflow related to real world data analyses.
 
 This study presents a complete, circular genome of _Leptospirillum ferriphilum_. The analysis of this newly sequenced genome, mRNA transcripts and protein concentrations allowed an in-depth and complete characterization of this organism's metabolic potential. The adaptation strategies for growing on the copper mineral chalcopyrite have been investigated. 
 
