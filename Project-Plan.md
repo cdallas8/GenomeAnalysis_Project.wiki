@@ -18,8 +18,8 @@ A potential pipeline for the basics analysis is shown below:
 Step | Method | Time | Short Description
 --- | --- | --- | --- 
 Genome Assembly | Canu | 11.5 h (2 cores) | Assembly of the pre-processed PacBio reads
-Assembly Quality Assessment | MUMmerplot | < 5' (1 core) | Checking the quality of the assembly
-Functional Annotation | Prokka, | <5' (1 core)| Different genome parts are investigated based on their function. 
+Assembly Quality Assessment | QUAST | < 15' (1 core) | Checking the quality of the assembly
+Functional Annotation | Prokka | <5' (1 core)| Different genome parts are investigated based on their function. 
 Synteny Comparison | BLAST | <5' | Compare closely related genomes
 Reads Pre-Processing | FastQC, Trimmomatic | 15', 15' for each file (2 cores) | Quality check of the raw RNA reads (before and after) and trimming
 Mapping RNA | BWA | 5 h (2 cores) | Mapping and counting RNA reads 
