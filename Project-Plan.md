@@ -59,3 +59,17 @@ Two datasets are used: PacBio SMRT DNA long-reads and Illumina RNA short-reads. 
 ### Time organization: 
 My plan is to follow the timeframe available in Appendix III of the Student Manual, in particular the deadlines for the compulsory lab sessions and to use them as checkpoints. 
 
+Step | Deadline
+--- | --- 
+Genome assembly | 08/04/2022
+Quality assessment | 08/04/2022
+Genome annotation | 08/04/2022
+Synteny comparison | 08/04/2022
+Reads pre-processing FastQC, Trimmomatic | 08/04/2022
+RNA mapping | 21/04/2022
+Reads counting | 21/04/2022
+Differential expression analysis | 27/04/2022
+Move on with extra analysis | 
+
+
+
