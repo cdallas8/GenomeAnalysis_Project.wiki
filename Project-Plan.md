@@ -33,9 +33,10 @@ Genome annotation is performed using Prokka which combines multiple tools for th
 
 A reads quality control must be performed to the raw RNA reads before RNA mapping. The pre-processing pipeline includes the quality control and trimming step. Quality control is performed before and after trimming and this is essential to firstly, assess the quality of the raw data and secondly, after removing the low quality parts of the reads, to double check the quality. For this step FastQC can be used for quality control and Trimmomatic for trimming. Trimming is a long and space consuming step. The input for the pre-processing pipeline is raw RNA short-reads from Illumina and the output are the reads with higher quality. This step in fact, increases the quality of the reads, but of course, it mainly depends on the initial quality of the raw reads. <br/>
 
-For RNA mapping BWA is used. It is a package for mapping low-divergence sequences against a reference genome. It works for sequences that do not present intron-exon structures, it is therefore indicated for bacteria RNA. The output of the previous step is taken as an input for RNA mapping and the alignment of the RNA reads against the genome, is given as output. <br/>
+For RNA mapping BWA is used. It is a package for mapping low-divergence sequences against a reference genome. It works for sequences that do not present intron-exon structures, it is therefore indicated for bacteria RNA. The output of the previous step is taken as an input for RNA mapping and the alignment of the RNA reads against the genome (in .sam format), is given as output. <br/>
 
-Differential expression analysis, in particular reads counting, is performed by HTseq which is a python package used to count the reads mapping to different genomic features - this allows to understand the amount of reads that has a particular role. It is a fundamental step required to analyze the expression of particular genes and to perform differential expression analysis. Differential expression analysis could be performed with DESeq2. <br/>
+From the obtained alignment, reads counting is performed by HTseq which is a python package used to count the number of reads mapping to different genomic features - this allows to roughly get an estimation of the genes and their expression.  <br/>
+Reads counting is a fundamental step to then analyze the expression of particular genes and to perform differential expression analysis. Differential expression analysis can be performed with DESeq2. <br/>
 
 Attention: Genome Assembly and Differential Expression Analysis Pipelines require long time. Need to schedule it well and let it run overnight. <br/>
 
@@ -45,7 +46,7 @@ Some other extra analysis that may be performed are the following:
 
 Step | Method 
 --- | --- 
-Assembly refinement and comparison with other software | Quast <br/>
+Assembly refinement and comparison with other software | MUMmerplot/QUAST for quality check <br/>
 Annotation refinement (verification and improvement) | EggNOGmapper <br/>
 Analysis of metabolic and other functional capabilities |  <br/>
 Comparative genomics - comparison of genes in common with other species |  <br/>
