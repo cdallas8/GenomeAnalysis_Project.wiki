@@ -57,7 +57,7 @@ Deeper analysis of the differential expression results | DESeq2 <br/>
 Two datasets are used: PacBio SMRT DNA long-reads and Illumina RNA short-reads. It is important to keep a good data structure as there is a high amount of data. For this reason, I am planning to create a different folder for each analysis step in order to have all the information organized based on the performed analysis. It is important to use informative names for folders and files. Big files need to be compressed.  Moreover, it is essential also to keep the metadata, which in this case are information about the sequencing data and how it was generated.
 
 ### Time organization: 
-My plan is to follow the timeframe available in Appendix III of the Student Manual, in particular the deadlines for the compulsory lab sessions and to use them as checkpoints. 
+My plan is to follow the timeframe available in Appendix III of the Student Manual, in particular the deadlines for the compulsory lab sessions and to use them as checkpoints. I am planning to finish all the planned analysis for the compulsory session of 13/05 and use these hours for small refinements and discussion about the performed analysis. 
 
 Step | Deadline
 --- | --- 
@@ -70,6 +70,6 @@ RNA mapping | 21/04/2022
 Reads counting | 21/04/2022
 Differential expression analysis | 27/04/2022
 Move on with extra analysis | 
-
+Last refinements/questions regarding the output analysis | 13/05/2022 
 
 
