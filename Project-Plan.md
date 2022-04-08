@@ -23,7 +23,7 @@ Functional Annotation | Prokka | <5' (1 core)| Different genome parts are invest
 Synteny Comparison | BLAST | <5' | Compare closely related genomes
 Reads Pre-Processing | FastQC, Trimmomatic | 15', 15' for each file (2 cores) | Quality check of the raw RNA reads (before and after) and trimming
 Mapping RNA | BWA | 5 h (2 cores) | Mapping and counting RNA reads 
-Analyzing Differential Expression | HTseq | 8 h | Investigate changes in expression levels 
+Analyzing Differential Expression | HTseq, DESeq2 | 8 h | Investigate changes in expression levels 
 
 In this pipeline, pre-processing of raw DNA reads is missing because both the quality control and trimming steps are included in the genome assembly step. For this step the assembler Canu is used (there are different kinds of assembler based on the data type). It is a de-novo whole genome shotgun that is indicated for long-reads and should therefore work well for the PacBio long-reads that are available. As cited above, Canu performs three steps: Correct, Trim and Assemble. Canu furnishes therefore information about the reads that were discarded after trimming - this knowledge may affect the analysis and the results. The input data are raw PacBio SMRT long-reads and the obtained output is an assembled genome. <br/>
 
