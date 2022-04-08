@@ -32,7 +32,7 @@ A quality assessment of the assembly is then performed using QUAST. I decided to
 
 Genome annotation is performed using Prokka which combines multiple tools for the annotation or prokaryotic genomes. It considers both structural and functional annotation and it is pretty fast. It takes as input the assembled genome sequence and output a labelled genome sequence with the relevant features. <br/>
 
-The fully assembled genome will be used to infer synteny with closely-related species - this will be done using BLASTn.
+The fully assembled genome will be used to infer synteny with closely-related species - this will be done using BLASTn. In this case I will most probably use the same strand they are using on the paper for comparison. 
 
 A reads quality control must be performed to the raw RNA reads before RNA mapping. The pre-processing pipeline includes the quality control and trimming step. Quality control is performed before and after trimming and this is essential to firstly, assess the quality of the raw data and secondly, after removing the low quality parts of the reads, to double check the quality. For this step FastQC can be used for quality control and Trimmomatic for trimming. Trimming is a long and space consuming step. The input for the pre-processing pipeline is raw RNA short-reads from Illumina and the output are the reads with higher quality. This step in fact, increases the quality of the reads, but of course, it mainly depends on the initial quality of the raw reads. <br/>
 
