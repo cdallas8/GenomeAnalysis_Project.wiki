@@ -66,10 +66,10 @@ Step | Deadline
 Genome assembly | 08/04/2022
 Quality assessment | 08/04/2022
 Genome annotation | 08/04/2022
-Synteny comparison | 12/04/2022
-Reads pre-processing FastQC, Trimmomatic | 18/04/2022
-RNA mapping | 21/04/2022
-Reads counting | 24/04/2022
+Synteny comparison | 21/04/2022
+Reads pre-processing FastQC, Trimmomatic | 21/04/2022
+RNA mapping | 27/04/2022
+Reads counting | 27/04/2022
 Differential expression analysis | 27/04/2022
 Move on with extra analysis | 
 Last refinements/questions regarding the output analysis | 13/05/2022 
