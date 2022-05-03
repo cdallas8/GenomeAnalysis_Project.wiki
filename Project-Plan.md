@@ -11,7 +11,7 @@ The genome was sequenced using PacBio single-molecule real time (SMRT) long-read
 
 The choice of the software that are used for the analysis are chosen based on the data type. The aim is to use a selection of softwares which perform the most reliable analysis and consequently good results, given the input. The input data for this project are: PacBio SMRT long-reads (DNA) and Illumina short-reads (RNA). <br/> 
 
-### Basic Analysis:
+### Basic Analysis
 
 A potential pipeline for the basics analysis is shown below: 
 
@@ -42,7 +42,7 @@ From the obtained alignment, reads counting is performed by HTseq which is a pyt
 
 Attention: Genome Assembly and Differential Expression Analysis Pipelines require long time. Need to schedule it well and let it run overnight. <br/>
 
-### Extra Analysis: 
+### Extra Analysis
 
 Some other extra analysis that may be performed are the following: 
 
@@ -55,10 +55,10 @@ Comparative genomics - comparison of genes in common with other species |  <br/>
 Identification of other sequences within the genome (promoters, repeats, ...) | <br/>
 Deeper analysis of the differential expression results | DESeq2 <br/>
 
-### Data organization: 
+### Data organization 
 Two datasets are used: PacBio SMRT DNA long-reads and Illumina RNA short-reads. It is important to keep a good data structure as there is a high amount of data. For this reason, I am planning to create a different folder for each analysis step in order to have all the information organized based on the performed analysis. It is important to use informative names for folders and files. Big files need to be compressed.  Moreover, it is essential also to keep the metadata, which in this case are information about the sequencing data and how it was generated.
 
-### Time organization: 
+### Time organization
 My plan is to follow the timeframe available in Appendix III of the Student Manual, in particular the deadlines for the compulsory lab sessions and to use them as checkpoints. I am planning to finish all the planned analysis for the compulsory session of 13/05 and use these hours for small refinements and discussion about the performed analysis. 
 
 Step | Deadline
