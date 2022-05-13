@@ -70,7 +70,7 @@ Synteny comparison | 21/04/2022
 Reads pre-processing FastQC, Trimmomatic | 21/04/2022
 RNA mapping | 27/04/2022
 Reads counting | 27/04/2022
-Differential expression analysis | 27/04/2022
+Differential expression analysis | 11/05/2022
 Move on with extra analysis | 
 Last refinements/questions regarding the output analysis | 13/05/2022 
 Finish wiki and prepare the presentation | 17/05/2022
