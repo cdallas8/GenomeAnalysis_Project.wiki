@@ -16,6 +16,8 @@ Script:
  genomeSize=2.57m useGrid=false\
  -pacbio-raw /home/chiar/genome_analysis/data/DNA_raw_data/*`
 
+For the complete code: 
+
 
 
 ## Extra Analysis: 
