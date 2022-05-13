@@ -16,7 +16,17 @@ Script:
  genomeSize=2.57m useGrid=false\
  -pacbio-raw /home/chiar/genome_analysis/data/DNA_raw_data/*`
 
-For the complete code: 
+The complete code is [here](Code/canu_script). 
+
+In detail: 
+
+-p – prefix of the output file. In this case it is: L_ferriphilum_assembly
+-d – output directory. In this case: /home/chiar/genome_analysis/01_genome_assembly/canu
+genomeSize: parameter giving the approximate value of the genome size in Mbp - 2.5 m 
+
+
+
+
 
 
 
