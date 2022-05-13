@@ -16,7 +16,7 @@ Script:
  genomeSize=2.57m useGrid=false\
  -pacbio-raw /home/chiar/genome_analysis/data/DNA_raw_data/*`
 
-The complete code is [here](Code/canu_script). 
+The complete code is [here](GenomeAnalysis_Project/Code/canu_script). 
 
 In detail: 
 
