@@ -46,6 +46,8 @@ The first one has a length of 2561990 which represents almost the entire length 
 
 When the assembly is performed and an assembled genome is available, a quality control is necessary to check that the obtained result actually is accurate enough to enable to build up more analysis with the assembly and to draw biological conclusions from the obtained output.
 
+For this part, Quast was used. It took as input the assembly performed in the previous step. 
+
 The code that was used is the following: 
 
 `quast.py /home/chiar/genome_analysis/genome_assembly/canu/L_ferriphilum_assembly.contigs.fasta -o /home/chiar/genome_analysis/02_genome_eval/quast --threads 1 -r /home/chiar/genome_analysis/data/reference/OBMB01.fasta `
@@ -54,6 +56,7 @@ The code that was used is the following:
 `-r` indicates the reference genome to which the assembled genome is compared to. The reference genome that was used is the genome obtained by Christel et. al (2017) 
 `--threads` is the number of used threads
 
+Comment on the result: 
 
 
 
