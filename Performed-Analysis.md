@@ -4,12 +4,9 @@
 
 Genome assembly is the first step that was performed because it is required also in the next analysis.
 
-_Leptospirillum ferriphilum_ genomic DNA was sequenced using PacBio SMRT and raw DNA PacBio long reads are used as input. As raw data are available the first step that needs to be done is a quality control of the data. However, as the assembler Canu was used, no reads preprocessing was required as Canu already includes the correction step while assembling the genome. 
+_Leptospirillum ferriphilum_ genomic DNA was sequenced using PacBio SMRT and raw DNA PacBio long reads are used as input. As raw data are available the first step that needs to be done is a quality control of the data. However, as the assembler Canu was used, no reads preprocessing was required as Canu already includes the correction step while assembling the genome. Canu pipeline consists of 3 steps: quality check, trimming and assembly. 
 
 Input = raw DNA reads – PacBio Long Reads 
-
-Important to remark that Canu did not stop on read quality – even if there were some low-quality data, it did not stop --- reformulate and change. 
-Information about the genome is found in literature (reference paper) and it was therefore provided to Canu. 
 
 Script: 
 `canu -p L_ferriphilum_assembly -d /home/chiar/genome_analysis/01_genome_assembly/canu genomeSize=2.57m useGrid=false stopOnReadQuality=false -pacbio-raw /home/chiar/genome_analysis/data/DNA_raw_data/*`
@@ -20,17 +17,28 @@ In detail:
 
 -p – prefix of the output file. In this case it is: L_ferriphilum_assembly
 -d – output directory. In this case: /home/chiar/genome_analysis/01_genome_assembly/canu
-genomeSize: parameter giving the approximate value of the genome size in Mbp - 2.5 m 
+genomeSize: parameter giving the approximate value of the genome size in Mbp - 2.5 m. This value is important as it gives Canu an estimation of the length of the genome that needs to be assembled in order to distribute the resources for the jobs to run. 
 useGrid=false restricts Canu to using only the current machine
-stopOnReadQuality=false it avoids that if the software detects that the quality of the PacBio reads is not as high as it would be optimal it will stop the assembly
+stopOnReadQuality=false as the quality of the reads is not optimal. If not set as false, if the software detects that the quality of the PacBio reads is not as high as it would be optimal it will stop the assembly. It should be false by default. 
+-pacbio-raw indicates the type of the input reads. 
 
 This code could be improved by creating an input and output path
 INPUT = /home/chiar/genome_analysis/data/DNA_raw_data/*
 OUTPUT = /home/chiar/genome_analysis/01_genome_assembly/canu
 and then using these variables: 
+canu -p L_ferriphilum_assembly -d $OUTPUT genomeSize=2.57m stopOnReadQuality=false -pacbio-raw $INPUT 
 
+Important to remark that Canu did not stop on read quality – even if there were some low-quality data, it did not stop --- reformulate and change. 
+Information about the genome is found in literature (reference paper) and it was therefore provided to Canu. 
 
+The assembly produced different contigs. The circular ones have been extracted with the following command: 
+`grep ">" L_ferriphilum_assembly.contigs.fasta  | grep Circular=yes`
 
+>tig00000001 len=2561990 reads=3814 class=contig suggestRepeat=no suggestBubble=no suggestCircular=yes 
+which is almost the entire genome length. 
+>tig00000010 len=4930 reads=26 class=contig suggestRepeat=no suggestBubble=yes suggestCircular=yes
+
+The first one has a length of 2561990 which represents almost the entire length of the genome. 
 
 
 
