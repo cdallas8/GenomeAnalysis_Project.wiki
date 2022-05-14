@@ -29,16 +29,22 @@ and then using these variables:
 canu -p L_ferriphilum_assembly -d $OUTPUT genomeSize=2.57m stopOnReadQuality=false -pacbio-raw $INPUT 
 
 Important to remark that Canu did not stop on read quality – even if there were some low-quality data, it did not stop --- reformulate and change. 
-Information about the genome is found in literature (reference paper) and it was therefore provided to Canu. 
+Information about the genome is found in literature (reference paper) and it was therefore provided to Canu.
+
+How many reads were excluded? How long are they? Is it relevant?
+How many reads were trimmed? is it probably because of the adapters?  
 
 The assembly produced different contigs. The circular ones have been extracted with the following command: 
 `grep ">" L_ferriphilum_assembly.contigs.fasta  | grep Circular=yes`
 
->tig00000001 len=2561990 reads=3814 class=contig suggestRepeat=no suggestBubble=no suggestCircular=yes 
-which is almost the entire genome length. 
+>tig00000001 len=2561990 reads=3814 class=contig suggestRepeat=no suggestBubble=no suggestCircular=yes  
 >tig00000010 len=4930 reads=26 class=contig suggestRepeat=no suggestBubble=yes suggestCircular=yes
 
-The first one has a length of 2561990 which represents almost the entire length of the genome. 
+The first one has a length of 2561990 which represents almost the entire length of the genome. Compare this to the contains that have been found in the reference paper. 
+
+### QUALITY ASSESSMENT
+
+When the assembly is performed and an assembled genome is available, a quality control is necessary to check that the obtained result actually is accurate enough to enable to build up more analysis with the assembly and to draw biological conclusions from the obtained output.
 
 
 
