@@ -1,11 +1,4 @@
-## Basics Analysis: 
+Basic Analysis 
+Extra Analysis 
 
-### GENOME ASSEMBLY 
-
-### 
-
-
-
-
-
-## Extra Analysis: 
+Work Progress 
