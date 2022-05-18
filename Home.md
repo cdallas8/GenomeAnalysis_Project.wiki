@@ -6,5 +6,6 @@ For more information: chiara.dalla-santa.8949@student.uu.se
 
 Table of content: 
 
-[[1. Project Plan|Project Plan]] <br/>
-[[2. Performed Analysis|]] 
+[[Project Plan|Project Plan]] <br/>
+[[0. Data and General Information|0. Data and General Information]] <br/>
+[[1. Genome Assembly|1. Genome Assembly]]  <br/>
